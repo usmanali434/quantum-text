@@ -1,0 +1,9 @@
+{
+  "name": "quantum-text",
+  "version": "1.0.0",
+  "description": "A lightweight string utility library for the Quantum Language ecosystem.",
+  "keywords": ["string", "text", "utilities", "quantum"],
+  "author": "Usman Ali",
+  "repository": "https://github.com/your-username/quantum-text",
+  "license": "MIT"
+}

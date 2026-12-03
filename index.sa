@@ -1,0 +1,13 @@
+class QText {
+    fn uppercase(let text) {
+        let res = text.toUpperCase();
+        return res;
+    }
+    
+    fn length(let text) {
+        let count = text.length;
+        return count;
+    }
+}
+
+let QText = QText();
